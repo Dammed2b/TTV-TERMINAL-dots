@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'TTVTerminal-SYSTEM-Menu-Test.zip'
+      - 'TTVTerminal-Stage7-SYSTEM-LOG.zip'
       - '.github/workflows/build-apk.yml'
 
 jobs:
@@ -18,12 +18,12 @@ jobs:
 
       - name: Verify ZIP
         run: |
-          test -f TTVTerminal-SYSTEM-Menu-Test.zip
+          test -f TTVTerminal-Stage7-SYSTEM-LOG.zip
 
       - name: Extract project
         run: |
           mkdir extracted
-          unzip TTVTerminal-SYSTEM-Menu-Test.zip -d extracted
+          unzip TTVTerminal-Stage7-SYSTEM-LOG.zip -d extracted
 
       - name: Set up Java
         uses: actions/setup-java@v4
