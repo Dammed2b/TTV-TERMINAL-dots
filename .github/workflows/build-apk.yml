@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'TTVTerminal-V3-Stage6-Analog-Interference-Visible-Static.zip'
+      - 'TTVTerminal-SYSTEM-Menu-Test.zip'
       - '.github/workflows/build-apk.yml'
 
 jobs:
@@ -18,12 +18,12 @@ jobs:
 
       - name: Verify ZIP
         run: |
-          test -f TTVTerminal-V3-Stage6-Analog-Interference-Visible-Static.zip
+          test -f TTVTerminal-SYSTEM-Menu-Test.zip
 
       - name: Extract project
         run: |
           mkdir extracted
-          unzip TTVTerminal-V3-Stage6-Analog-Interference-Visible-Static.zip -d extracted
+          unzip TTVTerminal-SYSTEM-Menu-Test.zip -d extracted
 
       - name: Set up Java
         uses: actions/setup-java@v4
